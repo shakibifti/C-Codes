@@ -1,0 +1,14 @@
+F:\C#\ConsoleApp1\B2\bin\Debug\net8.0\B2.exe
+F:\C#\ConsoleApp1\B2\bin\Debug\net8.0\B2.deps.json
+F:\C#\ConsoleApp1\B2\bin\Debug\net8.0\B2.runtimeconfig.json
+F:\C#\ConsoleApp1\B2\bin\Debug\net8.0\B2.dll
+F:\C#\ConsoleApp1\B2\bin\Debug\net8.0\B2.pdb
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\B2.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\B2.AssemblyInfoInputs.cache
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\B2.AssemblyInfo.cs
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\B2.csproj.CoreCompileInputs.cache
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\B2.dll
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\refint\B2.dll
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\B2.pdb
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\B2.genruntimeconfig.cache
+F:\C#\ConsoleApp1\B2\obj\Debug\net8.0\ref\B2.dll

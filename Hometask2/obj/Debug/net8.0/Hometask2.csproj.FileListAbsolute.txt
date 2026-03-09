@@ -1,0 +1,14 @@
+F:\C#\ConsoleApp1\Hometask2\bin\Debug\net8.0\Hometask2.exe
+F:\C#\ConsoleApp1\Hometask2\bin\Debug\net8.0\Hometask2.deps.json
+F:\C#\ConsoleApp1\Hometask2\bin\Debug\net8.0\Hometask2.runtimeconfig.json
+F:\C#\ConsoleApp1\Hometask2\bin\Debug\net8.0\Hometask2.dll
+F:\C#\ConsoleApp1\Hometask2\bin\Debug\net8.0\Hometask2.pdb
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\Hometask2.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\Hometask2.AssemblyInfoInputs.cache
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\Hometask2.AssemblyInfo.cs
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\Hometask2.csproj.CoreCompileInputs.cache
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\Hometask2.dll
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\refint\Hometask2.dll
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\Hometask2.pdb
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\Hometask2.genruntimeconfig.cache
+F:\C#\ConsoleApp1\Hometask2\obj\Debug\net8.0\ref\Hometask2.dll

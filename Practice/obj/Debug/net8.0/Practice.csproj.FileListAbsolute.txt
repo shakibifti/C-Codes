@@ -1,0 +1,14 @@
+F:\C#\ConsoleApp1\Practice\bin\Debug\net8.0\Practice.exe
+F:\C#\ConsoleApp1\Practice\bin\Debug\net8.0\Practice.deps.json
+F:\C#\ConsoleApp1\Practice\bin\Debug\net8.0\Practice.runtimeconfig.json
+F:\C#\ConsoleApp1\Practice\bin\Debug\net8.0\Practice.dll
+F:\C#\ConsoleApp1\Practice\bin\Debug\net8.0\Practice.pdb
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\Practice.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\Practice.AssemblyInfoInputs.cache
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\Practice.AssemblyInfo.cs
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\Practice.csproj.CoreCompileInputs.cache
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\Practice.dll
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\refint\Practice.dll
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\Practice.pdb
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\Practice.genruntimeconfig.cache
+F:\C#\ConsoleApp1\Practice\obj\Debug\net8.0\ref\Practice.dll

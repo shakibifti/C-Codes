@@ -1,0 +1,14 @@
+F:\C#\ConsoleApp1\FinalTask3\bin\Debug\net8.0\FinalTask3.exe
+F:\C#\ConsoleApp1\FinalTask3\bin\Debug\net8.0\FinalTask3.deps.json
+F:\C#\ConsoleApp1\FinalTask3\bin\Debug\net8.0\FinalTask3.runtimeconfig.json
+F:\C#\ConsoleApp1\FinalTask3\bin\Debug\net8.0\FinalTask3.dll
+F:\C#\ConsoleApp1\FinalTask3\bin\Debug\net8.0\FinalTask3.pdb
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\FinalTask3.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\FinalTask3.AssemblyInfoInputs.cache
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\FinalTask3.AssemblyInfo.cs
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\FinalTask3.csproj.CoreCompileInputs.cache
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\FinalTask3.dll
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\refint\FinalTask3.dll
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\FinalTask3.pdb
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\FinalTask3.genruntimeconfig.cache
+F:\C#\ConsoleApp1\FinalTask3\obj\Debug\net8.0\ref\FinalTask3.dll
